@@ -1,2 +1,2 @@
 # NyanInit
-the init system for nyanos :3
+the init system for SymbiOS :3
